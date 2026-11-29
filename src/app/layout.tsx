@@ -85,6 +85,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <meta name="google-site-verification" content="LCgjUBWB-RFhmwmCp3BTPplQ6oiogSfRuTmrutzrtdM" />
       <body className="font-sans antialiased">
         <SectionProvider>{children}</SectionProvider>
       </body>
