@@ -1,4 +1,3 @@
-
 import type React from "react"
 import type { Metadata } from "next"
 import { Geist, Geist_Mono } from "next/font/google"
@@ -34,6 +33,7 @@ export const metadata: Metadata = {
   },
 
   verification: {
+    // Keep ONLY the active verification code for https://pavel-ahmmed-hridoy.vercel.app
     google: "HfBFAq1qjAyGOo7ySnQZ7pnsEp0ZAAdSJ3pGzK0QHl0",
   },
 
@@ -85,7 +85,6 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <meta name="google-site-verification" content="LCgjUBWB-RFhmwmCp3BTPplQ6oiogSfRuTmrutzrtdM" />
       <body className="font-sans antialiased">
         <SectionProvider>{children}</SectionProvider>
       </body>
